@@ -1,0 +1,32 @@
+table.data-grid {
+  border-collapse: collapse;
+  border: 1px solid black;
+  width: 100%;
+}
+
+table.data-grid td,
+table.data-grid th {
+  border: 1px solid black;
+  padding: 5px;
+}
+
+/* .gridbtn {
+  padding: 12px 20px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 20px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+} */
+
+.gridbtn:hover {
+  background-color: #e66a6a;
+}
+
+tr:hover {
+  background-color: #dbdbdb;
+}
