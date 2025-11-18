@@ -18,8 +18,7 @@ namespace MedicalAPI.Modals
 
         public decimal TaxPercentage {  get; set; } 
 
-        public int StockQuantity { get; set; } 
-
-        
+        public int StockQuantity { get; set; }
+        public MedicineType MedicineType { get; set; }
     }
 }

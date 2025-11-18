@@ -1,12 +1,18 @@
 import { get } from "../../shared/common/api";
 
-const EMPTY: Global.Form = {
+const EMPTY: Global.MedicineForm = {
   name: "",
+  brand: "",
+  pricePerUnit: 0,
+  taxPercentage: 0,
+  stockQuantity: 0,
+  medicineTypeId: 0,
+  medicineTypeName: "",
 };
-export async function fetchMedicDetails(Id?: string) {
-  if (!Id) {
+export async function fetchMedicDetails(id?: string) {
+  if (!id) {
     return EMPTY;
   }
-  const result = await get<Global.Form>(`employee/department/${Id}`);
+  const result = await get<Global.MedicineForm>(`medicine/${id}`);
   return result ?? EMPTY;
 }

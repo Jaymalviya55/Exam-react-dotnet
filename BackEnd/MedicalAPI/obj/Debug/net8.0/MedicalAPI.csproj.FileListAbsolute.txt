@@ -169,3 +169,4 @@ C:\Exam\BackEnd\MedicalAPI\obj\Debug\net8.0\refint\MedicalAPI.dll
 C:\Exam\BackEnd\MedicalAPI\obj\Debug\net8.0\MedicalAPI.pdb
 C:\Exam\BackEnd\MedicalAPI\obj\Debug\net8.0\MedicalAPI.genruntimeconfig.cache
 C:\Exam\BackEnd\MedicalAPI\obj\Debug\net8.0\ref\MedicalAPI.dll
+C:\Exam\BackEnd\MedicalAPI\obj\Debug\net8.0\MedicalAPI.sourcelink.json

@@ -10,7 +10,7 @@ export default function MedicineType() {
     <>
       <Header title="Medical Store" />
       <Link to={"/master/medicine-type-add"}> Add Medic</Link>
-      <Card title="Medicine List"></Card>
+      <Card title="Medicine Of Type "></Card>
       <DataGrid
         data={data}
         columns={[
@@ -20,6 +20,7 @@ export default function MedicineType() {
           },
         ]}
       />
+      <Link to={"/master/medicines-list"}> Next Page </Link>
     </>
   );
 }

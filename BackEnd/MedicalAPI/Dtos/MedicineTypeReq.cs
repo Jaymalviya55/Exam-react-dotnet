@@ -1,10 +1,12 @@
-﻿using System.ComponentModel.DataAnnotations;
+﻿
+using System.ComponentModel.DataAnnotations;
 
 namespace MedicalAPI.Dtos
 {
     public class MedicineTypeReq
     {
-        [StringLength(maximumLength: 255, MinimumLength = 5, ErrorMessage = "Name cannot exceed 255 characters.")]
+       
+        [StringLength(maximumLength: 100, MinimumLength = 2, ErrorMessage = "Name must be between 2 and 100 characters.")]
         [Required]
         public string Name { get; set; } = null!;
     }

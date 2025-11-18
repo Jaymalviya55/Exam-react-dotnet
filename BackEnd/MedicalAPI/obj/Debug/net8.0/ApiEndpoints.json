@@ -43,8 +43,8 @@
   },
   {
     "ContainingType": "MedicalAPI.Controllers.CustomerPurchaseItemController",
-    "Method": "Get",
-    "RelativePath": "api/customermedicinepurchase",
+    "Method": "GetAll",
+    "RelativePath": "api/customermedicinepurchaseitem",
     "HttpMethod": "GET",
     "IsController": true,
     "Order": 0,
@@ -53,15 +53,15 @@
   },
   {
     "ContainingType": "MedicalAPI.Controllers.CustomerPurchaseItemController",
-    "Method": "Create",
-    "RelativePath": "api/customermedicinepurchase",
+    "Method": "AddItem",
+    "RelativePath": "api/customermedicinepurchaseitem",
     "HttpMethod": "POST",
     "IsController": true,
     "Order": 0,
     "Parameters": [
       {
-        "Name": "model",
-        "Type": "MedicalAPI.Dtos.CustomerMedicinePurchaseItemReq",
+        "Name": "dto",
+        "Type": "MedicalAPI.Dtos.CustomerMedicinePurchaseItemDto",
         "IsRequired": true
       }
     ],
@@ -69,8 +69,8 @@
   },
   {
     "ContainingType": "MedicalAPI.Controllers.CustomerPurchaseItemController",
-    "Method": "GetGroupById",
-    "RelativePath": "api/customermedicinepurchase/{id}",
+    "Method": "GetItemById",
+    "RelativePath": "api/customermedicinepurchaseitem/{id}",
     "HttpMethod": "GET",
     "IsController": true,
     "Order": 0,
@@ -163,6 +163,22 @@
     "ReturnTypes": []
   },
   {
+    "ContainingType": "MedicalAPI.Controllers.MedicineController",
+    "Method": "LowStock",
+    "RelativePath": "api/medicine/low-stock",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "threshold",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
     "ContainingType": "MedicalAPI.Controllers.MedicineTypeController",
     "Method": "GetAll",
     "RelativePath": "api/medicinetype",
@@ -240,26 +256,5 @@
       }
     ],
     "ReturnTypes": []
-  },
-  {
-    "ContainingType": "MedicalAPI.Controllers.WeatherForecastController",
-    "Method": "Get",
-    "RelativePath": "WeatherForecast",
-    "HttpMethod": "GET",
-    "IsController": true,
-    "Order": 0,
-    "Parameters": [],
-    "ReturnTypes": [
-      {
-        "Type": "System.Collections.Generic.IEnumerable\u00601[[MedicalAPI.WeatherForecast, MedicalAPI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
-        "MediaTypes": [
-          "text/plain",
-          "application/json",
-          "text/json"
-        ],
-        "StatusCode": 200
-      }
-    ],
-    "EndpointName": "GetWeatherForecast"
   }
 ]

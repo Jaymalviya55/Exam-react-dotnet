@@ -2,11 +2,11 @@
 {
     public class CustomerMedicinePurchaseItemDto
     {
-        public CustomerMedicinePurchaseItemDto(int id, int customerMedicinesPurchaseId, int medicineId, int quantity,
+        public CustomerMedicinePurchaseItemDto(int id, int customerMedicinePurchaseId, int medicineId, int quantity,
             decimal price, int discountPercent, decimal taxPercentage)
         {
             Id = id;
-            CustomerMedicinesPurchaseId = customerMedicinesPurchaseId;
+            CustomerMedicinePurchaseId = customerMedicinePurchaseId;
             MedicineId = medicineId;
             Quantity = quantity;
             Price = price;
@@ -16,7 +16,7 @@
         }
         public int Id { get; set; }
 
-        public int CustomerMedicinesPurchaseId { get; set; }
+        public int CustomerMedicinePurchaseId { get; set; }
 
         public int MedicineId { get; set; }
 
@@ -27,5 +27,6 @@
         public int DiscountPercent { get; set; }
 
         public decimal TaxPercentage { get; set; }
+       
     }
 }

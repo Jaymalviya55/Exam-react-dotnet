@@ -1,9 +1,9 @@
-﻿using MedicalAPI.AppDbContext;
+﻿
+using MedicalAPI.AppDbContext;
 using MedicalAPI.Dtos;
 using MedicalAPI.Modals;
 using Microsoft.AspNetCore.Mvc;
-
-// For more information on enabling Web API for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+using Microsoft.EntityFrameworkCore; 
 
 namespace MedicalAPI.Controllers
 {
@@ -18,22 +18,23 @@ namespace MedicalAPI.Controllers
         }
 
         [HttpGet]
-
         public IActionResult GetAll()
         {
             var model = _context.CustomerMedicinePurchase.ToList();
             return Ok(model);
         }
+
         [HttpGet("{id}")]
         public IActionResult GetGroupById(int id)
         {
             var model = _context.CustomerMedicinePurchase.FirstOrDefault(m => m.Id == id);
             if (model == null)
             {
-                return NotFound("Not found");
+                return NotFound("Purchase header not found");
             }
             return Ok(model);
         }
+        
         [HttpPost]
 
         public IActionResult Create([FromBody] CustomerMedicinePurchaseReq model)
@@ -46,7 +47,7 @@ namespace MedicalAPI.Controllers
             medicine.CustomerName = model.CustomerName;
             medicine.SellingDate = DateTime.Now;
             medicine.GrandTotal = model.GrandTotal;
-           
+
             _context.CustomerMedicinePurchase.Add(medicine);
             _context.SaveChanges();
 

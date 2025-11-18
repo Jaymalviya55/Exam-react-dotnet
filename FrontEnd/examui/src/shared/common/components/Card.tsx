@@ -7,7 +7,7 @@ interface CardProps {
 export default function Card(props: React.PropsWithChildren<CardProps>) {
   return (
     <>
-      <h2>{props.title}</h2>
+      <h3>{props.title}</h3>
       <div>{props.children}</div>
     </>
   );
