@@ -10,8 +10,5 @@
 
         public decimal GrandTotal { get; set; }
 
-        public ICollection<CustomerMedicinePurchaseItem> CustomerMedicinePurchaseItem { get; set; } = new List<CustomerMedicinePurchaseItem>();
-
-
     }
 }

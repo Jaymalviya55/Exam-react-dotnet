@@ -1,5 +1,7 @@
 import { useForm } from "react-hook-form";
 import Card from "../../shared/common/components/Card";
+import { useEffect, useState } from "react";
+import { get } from "../../shared/common/api";
 
 interface FormProps {
   onFormSubmit: (data: Global.MedicineForm) => void;
@@ -11,15 +13,34 @@ export default function MedicineForm(props: FormProps) {
   const { register, handleSubmit } = useForm<Global.MedicineForm>({
     defaultValues: props.fetchData,
   });
+
+  const [medicineType, setMedicineType] = useState<Global.MedicineType[]>([]);
+
+  useEffect(() => {
+    get<Global.MedicineType[]>("medicinetype").then((data) =>
+      setMedicineType(data ?? [])
+    );
+  }, []);
+
   return (
     <Card title="Update Medicines">
-      <form onSubmit={handleSubmit(props.onFormSubmit)}>
+      <form className="Addform" onSubmit={handleSubmit(props.onFormSubmit)}>
         <input type="text" placeholder="Name" {...register("name")} />
-        <input
-          type="text"
-          placeholder="Medicine Type"
-          {...register("medicineTypeId")}
-        />
+        <div
+          style={{ color: "white", display: "flex", flexDirection: "column" }}
+        >
+          <label>Medicine Type</label>
+          <select style={{ padding: 10 }} {...register("medicineTypeId")}>
+            <option>Select...</option>
+            {medicineType.map(({ id, name }) => {
+              return (
+                <option key={id} value={id}>
+                  {name}
+                </option>
+              );
+            })}
+          </select>
+        </div>
         <input type="text" placeholder="Brand" {...register("brand")} />
         <input
           type="text"

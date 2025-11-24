@@ -12,13 +12,13 @@ namespace MedicalAPI.Modals
 
         public int MedicineTypeId {  get; set; }
 
-        public string Brand { get; set; } = null!;
+        public string Brand { get; set; } = string.Empty;
 
         public decimal PricePerUnit { get; set; }
 
         public decimal TaxPercentage {  get; set; } 
 
         public int StockQuantity { get; set; }
-        public MedicineType MedicineType { get; set; }
+        
     }
 }

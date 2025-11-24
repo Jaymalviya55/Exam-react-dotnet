@@ -15,11 +15,11 @@ namespace MedicalAPI.Dtos
         public string Brand { get; set; } = null!;
 
         [Required]
-        [Range(1, int.MaxValue, ErrorMessage = "Medicine Type ID is required.")]
+        [Range(1, int.MaxValue)]
         public int MedicineTypeId { get; set; }
 
         [Required]
-        [Range(typeof(decimal), "0.01", "9999999.99", ErrorMessage = "Price must be a positive value, maximum 9,999,999.99.")]
+        [Range(typeof(decimal), "0.01", "9999999.99")]
         public decimal PricePerUnit { get; set; }
 
         [Required]

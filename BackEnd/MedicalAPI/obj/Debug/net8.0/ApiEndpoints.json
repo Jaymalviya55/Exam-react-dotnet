@@ -60,7 +60,7 @@
     "Order": 0,
     "Parameters": [
       {
-        "Name": "dto",
+        "Name": "model",
         "Type": "MedicalAPI.Dtos.CustomerMedicinePurchaseItemDto",
         "IsRequired": true
       }

@@ -1,12 +1,16 @@
-﻿namespace MedicalAPI.Dtos
+﻿using MedicalAPI.Modals;
+
+namespace MedicalAPI.Dtos
 {
     public class CustomerMedicinePurchaseItemDto
     {
-        public CustomerMedicinePurchaseItemDto(int id, int customerMedicinePurchaseId, int medicineId, int quantity,
+        public CustomerMedicinePurchaseItemDto(int id, int customerMedicinePurchaseId, string customerName, int medicineId, string medicineName, int quantity,
             decimal price, int discountPercent, decimal taxPercentage)
         {
             Id = id;
             CustomerMedicinePurchaseId = customerMedicinePurchaseId;
+            CustomerName = customerName;
+            MedicineName = medicineName;
             MedicineId = medicineId;
             Quantity = quantity;
             Price = price;
@@ -14,19 +18,23 @@
             TaxPercentage = taxPercentage;
 
         }
-        public int Id { get; set; }
+        public int Id { get;}
 
-        public int CustomerMedicinePurchaseId { get; set; }
+        public int CustomerMedicinePurchaseId { get;}
 
-        public int MedicineId { get; set; }
+        public string CustomerName { get; } 
 
-        public int Quantity { get; set; }
+        public int MedicineId { get;}
+        public string MedicineName { get; }
 
-        public decimal Price { get; set; }
+        public int Quantity { get;}
 
-        public int DiscountPercent { get; set; }
+        public decimal Price { get; }
 
-        public decimal TaxPercentage { get; set; }
+        public int DiscountPercent { get;}
+
+        public decimal TaxPercentage { get;}
        
     }
 }
+

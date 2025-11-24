@@ -15,11 +15,7 @@
         public  int DiscountPercent {  get; set; }
 
         public decimal TaxPercentage { get; set; }
-      
-        public CustomerMedicinePurchase CustomerMedicinePurchase { get; set; } = null!;
-
      
-        public Medicine Medicine { get; set; } = null!;
 
     }
 }

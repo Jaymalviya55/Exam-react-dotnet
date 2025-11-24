@@ -13,7 +13,7 @@ export default function CustomerPurchaseForm(props: FormProps) {
   });
   return (
     <Card title="Buy Medicines">
-      <form onSubmit={handleSubmit(props.onFormSubmit)}>
+      <form className="Addform" onSubmit={handleSubmit(props.onFormSubmit)}>
         <input
           type="text"
           placeholder="Purchase Id"

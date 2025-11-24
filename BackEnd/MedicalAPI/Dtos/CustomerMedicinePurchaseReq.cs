@@ -8,13 +8,8 @@ namespace MedicalAPI.Dtos
     {
         [Required]
         [StringLength(maximumLength: 1000)] 
-        public string CustomerName { get; set; } = null!;
-        
-
-        [Required(ErrorMessage = "At least one item must be included in the sale.")]
-        [MinLength(1, ErrorMessage = "At least one item must be included in the sale.")]
-        public List<CustomerMedicinePurchaseItemReq> Items { get; set; } = new List<CustomerMedicinePurchaseItemReq>();
-
+        public string CustomerName { get; set; } = string.Empty;
+        public DateTime SellingDate { get; set; }
         public decimal GrandTotal { get; set; }
 
     }

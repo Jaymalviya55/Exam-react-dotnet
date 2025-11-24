@@ -1,0 +1,92 @@
+/* AddList.css or append to Card.css if preferred */
+
+/* --- Form Container Styling --- */
+.Addform {
+  display: flex;
+  flex-direction: column; /* Inputs stacked vertically */
+  gap: 15px; /* Spacing between form elements */
+  padding: 20px;
+  background-color: #ccd3db; /* Light background for the form area */
+  border-radius: 8px;
+}
+
+/* --- Label Styling --- */
+.Addform label {
+  font-weight: 600;
+  color: #333;
+  margin-bottom: -5px; /* Adjust spacing above the select element */
+  font-size: 0.95rem;
+}
+
+/* --- Input and Select Styling --- */
+.Addform input[type="text"],
+.Addform select {
+  padding: 12px 15px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 1rem;
+  color: #555;
+  transition: border-color 0.3s, box-shadow 0.3s;
+  width: 100%; /* Take full width of the form container */
+  box-sizing: border-box; /* Include padding/border in element's total width and height */
+  /* Remove default focus outline and apply a custom one */
+  outline: none;
+}
+
+.Addform input[type="text"]:focus,
+.Addform select:focus {
+  border-color: #007bff; /* Primary blue on focus */
+  box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.25); /* Subtle focus glow */
+}
+
+/* Specific styling for the Select dropdown */
+.Addform select {
+  /* Ensure a uniform look across browsers */
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  appearance: none;
+  background-image: url("data:image/svg+xml;charset=US-ASCII,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22292.4%22%20height%3D%22292.4%22%3E%3Cpath%20fill%3D%22%23000000%22%20d%3D%22M287%20199L146.2%2058.2%205.4%20199H287z%22%2F%3E%3C%2Fsvg%3E"); /* Custom arrow for select */
+  background-repeat: no-repeat;
+  background-position: right 15px top 50%;
+  background-size: 0.65em auto;
+  padding-right: 30px; /* Space for the custom arrow */
+}
+
+/* --- Button Styling --- */
+.Addform button[type="submit"] {
+  color: white;
+  background-color: #0056b3;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 1.1rem;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  margin-top: 10px; /* Extra space above the button */
+  transition: background-color 0.3s, transform 0.1s;
+}
+
+.Addform button[type="submit"]:hover {
+  background-color: #28a745; /* Slightly darker green on hover */
+}
+
+.Addform button[type="submit"]:active {
+  transform: scale(0.99); /* Slight press effect */
+}
+
+/* --- Placeholder Text Styling (Optional but nice) --- */
+.Addform input::placeholder {
+  color: #aaa;
+  font-style: italic;
+}
+
+/* --- Card Title (Assuming your Card component has a title/header) --- */
+/* Note: This might be handled by your Card.css, but including it for completeness */
+/* .Card h2 {
+  font-size: 1.5rem;
+  color: #333;
+  margin-bottom: 20px;
+  border-bottom: 2px solid #eee;
+  padding-bottom: 10px;
+} */

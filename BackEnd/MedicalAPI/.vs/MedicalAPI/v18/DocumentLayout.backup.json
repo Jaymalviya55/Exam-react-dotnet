@@ -1,0 +1,171 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Exam\\BackEnd\\MedicalAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A8C39650-7A2B-45E0-ADAF-1534B9341A7F}|MedicalAPI.csproj|c:\\exam\\backend\\medicalapi\\controllers\\customerpurchaseitemcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8C39650-7A2B-45E0-ADAF-1534B9341A7F}|MedicalAPI.csproj|solutionrelative:controllers\\customerpurchaseitemcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8C39650-7A2B-45E0-ADAF-1534B9341A7F}|MedicalAPI.csproj|c:\\exam\\backend\\medicalapi\\modals\\customermedicinepurchase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8C39650-7A2B-45E0-ADAF-1534B9341A7F}|MedicalAPI.csproj|solutionrelative:modals\\customermedicinepurchase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8C39650-7A2B-45E0-ADAF-1534B9341A7F}|MedicalAPI.csproj|c:\\exam\\backend\\medicalapi\\controllers\\customermedicinecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8C39650-7A2B-45E0-ADAF-1534B9341A7F}|MedicalAPI.csproj|solutionrelative:controllers\\customermedicinecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8C39650-7A2B-45E0-ADAF-1534B9341A7F}|MedicalAPI.csproj|c:\\exam\\backend\\medicalapi\\controllers\\receiptcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8C39650-7A2B-45E0-ADAF-1534B9341A7F}|MedicalAPI.csproj|solutionrelative:controllers\\receiptcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8C39650-7A2B-45E0-ADAF-1534B9341A7F}|MedicalAPI.csproj|c:\\exam\\backend\\medicalapi\\dtos\\receiptitemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8C39650-7A2B-45E0-ADAF-1534B9341A7F}|MedicalAPI.csproj|solutionrelative:dtos\\receiptitemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8C39650-7A2B-45E0-ADAF-1534B9341A7F}|MedicalAPI.csproj|c:\\exam\\backend\\medicalapi\\dtos\\receiptdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8C39650-7A2B-45E0-ADAF-1534B9341A7F}|MedicalAPI.csproj|solutionrelative:dtos\\receiptdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8C39650-7A2B-45E0-ADAF-1534B9341A7F}|MedicalAPI.csproj|c:\\exam\\backend\\medicalapi\\dtos\\customermedicinepurchaseitemreq.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8C39650-7A2B-45E0-ADAF-1534B9341A7F}|MedicalAPI.csproj|solutionrelative:dtos\\customermedicinepurchaseitemreq.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8C39650-7A2B-45E0-ADAF-1534B9341A7F}|MedicalAPI.csproj|c:\\exam\\backend\\medicalapi\\medicalapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{A8C39650-7A2B-45E0-ADAF-1534B9341A7F}|MedicalAPI.csproj|solutionrelative:medicalapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8C39650-7A2B-45E0-ADAF-1534B9341A7F}|MedicalAPI.csproj|c:\\exam\\backend\\medicalapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8C39650-7A2B-45E0-ADAF-1534B9341A7F}|MedicalAPI.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 9,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ReceiptController.cs",
+              "DocumentMoniker": "C:\\Exam\\BackEnd\\MedicalAPI\\Controllers\\ReceiptController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ReceiptController.cs",
+              "ToolTip": "C:\\Exam\\BackEnd\\MedicalAPI\\Controllers\\ReceiptController.cs",
+              "RelativeToolTip": "Controllers\\ReceiptController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T11:42:55.273Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ReceiptItemDto.cs",
+              "DocumentMoniker": "C:\\Exam\\BackEnd\\MedicalAPI\\Dtos\\ReceiptItemDto.cs",
+              "RelativeDocumentMoniker": "Dtos\\ReceiptItemDto.cs",
+              "ToolTip": "C:\\Exam\\BackEnd\\MedicalAPI\\Dtos\\ReceiptItemDto.cs",
+              "RelativeToolTip": "Dtos\\ReceiptItemDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAgAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T11:41:23.432Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ReceiptDto.cs",
+              "DocumentMoniker": "C:\\Exam\\BackEnd\\MedicalAPI\\Dtos\\ReceiptDto.cs",
+              "RelativeDocumentMoniker": "Dtos\\ReceiptDto.cs",
+              "ToolTip": "C:\\Exam\\BackEnd\\MedicalAPI\\Dtos\\ReceiptDto.cs",
+              "RelativeToolTip": "Dtos\\ReceiptDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T11:38:57.307Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CustomerMedicineController.cs",
+              "DocumentMoniker": "C:\\Exam\\BackEnd\\MedicalAPI\\Controllers\\CustomerMedicineController.cs",
+              "RelativeDocumentMoniker": "Controllers\\CustomerMedicineController.cs",
+              "ToolTip": "C:\\Exam\\BackEnd\\MedicalAPI\\Controllers\\CustomerMedicineController.cs",
+              "RelativeToolTip": "Controllers\\CustomerMedicineController.cs",
+              "ViewState": "AgIAAEEAAAAAAAAAAAAuwF8AAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T11:33:11.854Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CustomerMedicinePurchaseItemReq.cs",
+              "DocumentMoniker": "C:\\Exam\\BackEnd\\MedicalAPI\\Dtos\\CustomerMedicinePurchaseItemReq.cs",
+              "RelativeDocumentMoniker": "Dtos\\CustomerMedicinePurchaseItemReq.cs",
+              "ToolTip": "C:\\Exam\\BackEnd\\MedicalAPI\\Dtos\\CustomerMedicinePurchaseItemReq.cs",
+              "RelativeToolTip": "Dtos\\CustomerMedicinePurchaseItemReq.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T11:26:25.675Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CustomerPurchaseItemController.cs",
+              "DocumentMoniker": "C:\\Exam\\BackEnd\\MedicalAPI\\Controllers\\CustomerPurchaseItemController.cs",
+              "RelativeDocumentMoniker": "Controllers\\CustomerPurchaseItemController.cs",
+              "ToolTip": "C:\\Exam\\BackEnd\\MedicalAPI\\Controllers\\CustomerPurchaseItemController.cs",
+              "RelativeToolTip": "Controllers\\CustomerPurchaseItemController.cs",
+              "ViewState": "AgIAAEkAAAAAAAAAAAAewGMAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T07:51:28.762Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MedicalAPI.csproj",
+              "DocumentMoniker": "C:\\Exam\\BackEnd\\MedicalAPI\\MedicalAPI.csproj",
+              "RelativeDocumentMoniker": "MedicalAPI.csproj",
+              "ToolTip": "C:\\Exam\\BackEnd\\MedicalAPI\\MedicalAPI.csproj",
+              "RelativeToolTip": "MedicalAPI.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-20T06:07:04.716Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Exam\\BackEnd\\MedicalAPI\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Exam\\BackEnd\\MedicalAPI\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAQwB4AAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T06:06:26.611Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CustomerMedicinePurchase.cs",
+              "DocumentMoniker": "C:\\Exam\\BackEnd\\MedicalAPI\\Modals\\CustomerMedicinePurchase.cs",
+              "RelativeDocumentMoniker": "Modals\\CustomerMedicinePurchase.cs",
+              "ToolTip": "C:\\Exam\\BackEnd\\MedicalAPI\\Modals\\CustomerMedicinePurchase.cs",
+              "RelativeToolTip": "Modals\\CustomerMedicinePurchase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T09:39:40.291Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

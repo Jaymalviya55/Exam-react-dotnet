@@ -1,12 +1,13 @@
 import { Route, Routes } from "react-router-dom";
-import MedicineType from "./pages/medicine-type";
-import AddMedicineType from "./pages/medicine-type-add";
-import MedicinesList from "./pages/medicines-list";
-import MedicineAdd from "./pages/Medicine-List-Add";
-import MedicineEdit from "./pages/Medicine-List-Edit";
-import CustomerPurchasedList from "./pages/Customer-Purchased-List";
-import CustomerPurchaseItem from "./pages/Customer-Purchase-Item";
-import LowStock from "./pages/LowStock";
+import MedicineAdd from "./pages/medicines/Medicine-List-Add";
+import MedicineEdit from "./pages/medicines/Medicine-List-Edit";
+import CustomerPurchasedList from "./pages/customer-purchase-item/Customer-Purchased-List";
+import CustomerPurchaseItem from "./pages/customer-purchase-item/Customer-Purchased-Item";
+import LowStock from "./pages/medicines/LowStock";
+import MedicineType from "./pages/medicine-type/Medicine-Type";
+import AddMedicineType from "./pages/medicine-type/Medicine-Type-Add";
+import MedicinesList from "./pages/medicines/Medicines-List";
+import CustomerMedicinePurchase from "./pages/customer-medicine/Customer-Medicine-Purchase";
 
 export default function Master() {
   return (
@@ -26,6 +27,10 @@ export default function Master() {
           element={<CustomerPurchaseItem />}
         />
         <Route path="low-stock" element={<LowStock />} />
+        <Route
+          path="customer-medicine-purchase"
+          element={<CustomerMedicinePurchase />}
+        />
       </Routes>
     </>
   );

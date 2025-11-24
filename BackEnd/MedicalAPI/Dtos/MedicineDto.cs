@@ -2,31 +2,49 @@
 
 namespace MedicalAPI.Dtos
 {
-    public class MedicineDto
+    //    public class MedicineDto(int id, string name, string brand, decimal pricePerUnit, decimal taxPercentage,
+    //            int stockQuantity, int medicineTypeId, string medicineTypeName)
+    //    {
+
+    //        //{
+    //        //    Id = id;
+    //        //    Name = name;
+    //        //    MedicineTypeId = medicineTypeId;
+    //        //    MedicineTypeName = medicineTypeName;
+    //        //    Brand = brand;
+    //        //    PricePerUnit = pricePerUnit;
+    //        //    TaxPercentage = taxPercentage;
+    //        //    StockQuantity = stockQuantity;
+
+    //        //}
+
+    //        public int Id { get; } = id;
+
+    //        public string Name { get; } = name;
+
+    //        public int MedicineTypeId { get;} = medicineTypeId;
+
+    //        public string MedicineTypeName { get;} = medicineTypeName;
+
+    //        public string Brand { get; } = brand;
+
+    //        public decimal PricePerUnit { get;  } = pricePerUnit;
+
+    //        public decimal TaxPercentage { get; } = taxPercentage;
+
+    //        public int StockQuantity { get; } = stockQuantity;
+    //    }
+    //}
+    public sealed class MedicineDto(int id, string name, int medicineTypeId, string medicineName, string brand, decimal pricePerUnit, decimal taxPercentage, int stockQuantity)
     {
-        public MedicineDto ( int id, string name, string brand, decimal pricePerUnit, decimal taxPercentage, int stockQuantity, int medicineTypeId)
-        {
-            Id = id;
-            Name = name;
-            Brand = brand;
-            PricePerUnit = pricePerUnit;
-            TaxPercentage = taxPercentage;
-            StockQuantity = stockQuantity;
-            MedicineTypeId = medicineTypeId;
-        }
+        public int Id { get; } = id;
+        public string Name { get; } = name;
+        public int MedicineTypeId { get; } = medicineTypeId;
+        public string MedicineTypeName { get; } = medicineName;
+        public string Brand { get; } = brand;
+        public decimal PricePerUnit { get; } = pricePerUnit;
+        public decimal TaxPercentage { get; } = taxPercentage;
+        public int StockQuantity { get; } = stockQuantity;
 
-        public int Id { get; set; } 
-
-        public string Name { get; set; } 
-
-        public int MedicineTypeId { get; set; } 
-
-        public string Brand { get; set; } 
-
-        public decimal PricePerUnit { get; set; } 
-
-        public decimal TaxPercentage { get; set; }
-
-        public int StockQuantity { get; set; } 
     }
 }
