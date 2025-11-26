@@ -41,7 +41,7 @@ export function useCustomerMedicinePurchaseQuery() {
   return useQuery({
     queryKey: QUERY_KEY,
     queryFn: () => {
-      return get<Global.CustomerMedicinePurchase[]>("customermedicine");
+      return get<Global.CustomerMedicinePurchase[]>("customermedicinepurchase");
     },
   });
 }

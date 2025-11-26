@@ -22,8 +22,12 @@ namespace MedicalAPI.Controllers
 
         public IActionResult GetAll()
         {
-            var model = _context.MedicineType.ToList();
-            return Ok(model);
+
+            List<MedicineTypeDto> medicinetypeDto = _context.MedicineType
+               .Select(c => new MedicineTypeDto
+               (c.Id, c.Name))
+               .ToList();
+            return Ok(medicinetypeDto);
         }
         [HttpGet("{id}")]
         public IActionResult GetGroupById(int id)

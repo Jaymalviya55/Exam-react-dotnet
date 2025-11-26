@@ -5,7 +5,7 @@
     "version": "1.0"
   },
   "paths": {
-    "/api/customermedicine": {
+    "/api/customermedicinepurchase": {
       "get": {
         "tags": [
           "CustomerMedicine"
@@ -66,7 +66,7 @@
         }
       }
     },
-    "/api/customermedicine/{id}": {
+    "/api/customermedicinepurchase/{id}": {
       "get": {
         "tags": [
           "CustomerMedicine"
@@ -89,7 +89,7 @@
         }
       }
     },
-    "/api/customermedicine/filter": {
+    "/api/customermedicinepurchase/filter": {
       "get": {
         "tags": [
           "CustomerMedicine"

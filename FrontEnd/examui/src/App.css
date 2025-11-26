@@ -40,3 +40,11 @@
 .read-the-docs {
   color: #888;
 }
+/* Add a margin-top to the main content area 
+  that is equal to or slightly greater than the 
+  height of your fixed navbar (e.g., 50px). 
+*/
+.main-content-container {
+  margin-top: 60px; /* Adjust this value (e.g., 50px + 10px breathing room) */
+  padding: 20px; /* Optional: Add padding around your content */
+}

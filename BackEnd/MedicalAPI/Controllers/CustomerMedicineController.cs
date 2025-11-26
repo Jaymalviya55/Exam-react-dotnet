@@ -7,7 +7,7 @@ using Microsoft.EntityFrameworkCore;
 
 namespace MedicalAPI.Controllers
 {
-    [Route("api/customermedicine")]
+    [Route("api/customermedicinepurchase")]
     [ApiController]
     public class CustomerMedicineController : ControllerBase
     {

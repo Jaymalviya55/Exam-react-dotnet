@@ -14,7 +14,7 @@ export default function CustomerPurchaseForm(props: FormProps) {
     });
   return (
     <Card title="Add Customer">
-      <form className="Addform" onSubmit={handleSubmit(props.onFormSubmit)}>
+      <form className="" onSubmit={handleSubmit(props.onFormSubmit)}>
         <input
           type="text"
           placeholder="Customer Name"
@@ -24,11 +24,6 @@ export default function CustomerPurchaseForm(props: FormProps) {
           type="datetime-local"
           placeholder="Selling Date"
           {...register("sellingDate")}
-        />
-        <input
-          type="text"
-          placeholder="Grand Total"
-          {...register("grandTotal")}
         />
 
         <button type="submit">{props.buttonCaption}</button>

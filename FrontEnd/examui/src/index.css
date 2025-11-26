@@ -66,3 +66,20 @@ button:focus-visible {
     background-color: #f9f9f9;
   }
 }
+
+.navbar {
+  /* Positioning Fix */
+  position: fixed; /* Takes the navbar out of the normal flow */
+  top: 0; /* Places it at the very top of the viewport */
+  left: 0; /* Starts it from the left edge */
+  right: 0; /* Extends it to the right edge (full width) */
+  z-index: 1000; /* Ensures the navbar sits on top of all other content */
+
+  /* Existing Styles */
+  display: flex;
+  gap: 10px;
+  /* Remove or significantly reduce margin-bottom: 70px; as fixed elements don't need it */
+  padding: 10px 20px; /* Add some padding for visual space */
+  background-color: #f8f8f8; /* Add a background color so content below doesn't show through */
+  border-bottom: 1px solid #ccc;
+}

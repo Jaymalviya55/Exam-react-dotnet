@@ -2,7 +2,7 @@
   {
     "ContainingType": "MedicalAPI.Controllers.CustomerMedicineController",
     "Method": "GetAll",
-    "RelativePath": "api/customermedicine",
+    "RelativePath": "api/customermedicinepurchase",
     "HttpMethod": "GET",
     "IsController": true,
     "Order": 0,
@@ -12,7 +12,7 @@
   {
     "ContainingType": "MedicalAPI.Controllers.CustomerMedicineController",
     "Method": "Create",
-    "RelativePath": "api/customermedicine",
+    "RelativePath": "api/customermedicinepurchase",
     "HttpMethod": "POST",
     "IsController": true,
     "Order": 0,
@@ -28,7 +28,7 @@
   {
     "ContainingType": "MedicalAPI.Controllers.CustomerMedicineController",
     "Method": "Delete",
-    "RelativePath": "api/customermedicine",
+    "RelativePath": "api/customermedicinepurchase",
     "HttpMethod": "DELETE",
     "IsController": true,
     "Order": 0,
@@ -44,7 +44,7 @@
   {
     "ContainingType": "MedicalAPI.Controllers.CustomerMedicineController",
     "Method": "GetGroupById",
-    "RelativePath": "api/customermedicine/{id}",
+    "RelativePath": "api/customermedicinepurchase/{id}",
     "HttpMethod": "GET",
     "IsController": true,
     "Order": 0,
@@ -60,7 +60,7 @@
   {
     "ContainingType": "MedicalAPI.Controllers.CustomerMedicineController",
     "Method": "GetByFilter",
-    "RelativePath": "api/customermedicine/filter",
+    "RelativePath": "api/customermedicinepurchase/filter",
     "HttpMethod": "GET",
     "IsController": true,
     "Order": 0,

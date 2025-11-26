@@ -12,13 +12,13 @@ namespace MedicalAPI.Dtos
             GrandTotal = grandTotal;
           
         }
-        public int Id { get; set; }
+        public int Id { get; }
 
-        public string CustomerName { get; set; } = null!;
+        public string CustomerName { get; } = null!;
 
-        public DateTime SellingDate { get; set; }
+        public DateTime SellingDate { get; }
 
-        public decimal GrandTotal { get; set; }
+        public decimal GrandTotal { get; }
 
 
     }

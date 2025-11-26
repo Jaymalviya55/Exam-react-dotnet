@@ -4,11 +4,11 @@ using MedicalAPI.AppDbContext;
 using MedicalAPI.Dtos;
 using MedicalAPI.Modals;
 using Microsoft.AspNetCore.Mvc;
-using Microsoft.EntityFrameworkCore; 
+using Microsoft.EntityFrameworkCore;
 
 namespace MedicalAPI.Controllers
 {
-    [Route("api/customermedicinepurchaseitem")] 
+    [Route("api/customermedicinepurchaseitem")]
     [ApiController]
     public class CustomerPurchaseItemController : ControllerBase
     {
@@ -49,6 +49,7 @@ namespace MedicalAPI.Controllers
             {
                 return BadRequest(ModelState);
             }
+
             Medicine? medicine = _context.Medicine.Find(request.MedicineId);
             if (medicine == null)
             {
@@ -64,17 +65,18 @@ namespace MedicalAPI.Controllers
             {
                 return NotFound($"Purchase with ID {request.CustomerMedicinePurchaseId} not found.");
             }
+
             medicine.StockQuantity -= request.Quantity;
             _context.Medicine.Update(medicine);
+
             decimal pricePerUnit = medicine.PricePerUnit;
             decimal quantity = request.Quantity;
 
             decimal totalPrice = pricePerUnit * quantity;
+            decimal discount = totalPrice * 0.05m;      // 5% discount
 
-
-            decimal discount = totalPrice * 5/100;   // 5% discount     
-            decimal finalPrice = totalPrice - discount;
-
+            // The crucial fix to prevent decimal overflow in the DB
+            decimal finalPrice = Math.Round(totalPrice - discount, 4, MidpointRounding.AwayFromZero);
 
             request.Price = finalPrice;
             request.DiscountPercent = 5;
@@ -91,13 +93,15 @@ namespace MedicalAPI.Controllers
             };
             _context.CustomerMedicinePurchaseItem.Add(purchaseItem);
             _context.SaveChanges();
+
             var total = _context.CustomerMedicinePurchaseItem
-  .Where(i => i.CustomerMedicinePurchaseId == request.CustomerMedicinePurchaseId)
-  .Sum(i => i.Price);
+                .Where(i => i.CustomerMedicinePurchaseId == request.CustomerMedicinePurchaseId)
+                .Sum(i => i.Price);
 
             purchase.GrandTotal = total;
             _context.CustomerMedicinePurchase.Update(purchase);
             _context.SaveChanges();
+
             return Ok(new CustomerMedicinePurchaseItemDto(purchaseItem.Id,
                 purchase.Id,
                 purchase.CustomerName,
@@ -107,94 +111,6 @@ namespace MedicalAPI.Controllers
                 purchaseItem.Price,
                 purchaseItem.DiscountPercent,
                 medicine.TaxPercentage));
-
         }
-        //    [HttpPost]
-        //    public IActionResult AddItem([FromBody] CustomerMedicinePurchaseItemDto model)
-        //    {
-        //        var purchase = _context.CustomerMedicinePurchase.FirstOrDefault(x => x.Id == model.CustomerMedicinePurchaseId);
-
-        //        if (purchase == null)
-        //            return NotFound("Purchase record not found.");
-
-        //        var medicine = _context.Medicine
-        //            .FirstOrDefault(m => m.Id == model.MedicineId);
-
-        //        if (medicine == null)
-        //            return NotFound("Medicine not found.");
-
-        //        if (medicine.StockQuantity < model.Quantity)
-        //            return BadRequest($"Not enough stock. Available: {medicine.StockQuantity}");
-
-
-        //        decimal pricePerUnit = medicine.PricePerUnit;
-        //        decimal quantity = model.Quantity;
-
-        //        decimal totalPrice = pricePerUnit * quantity;
-
-        //        decimal discount = totalPrice * 0.05m;  
-        //        decimal finalPrice = totalPrice - discount;
-
-        //        model.Price = finalPrice;
-        //        model.DiscountPercent = 5;
-        //        model.TaxPercentage = medicine.TaxPercentage;
-
-
-        //        medicine.StockQuantity -= model.Quantity;
-        //        _context.Medicine.Update(medicine);
-
-
-        //        CustomerMedicinePurchaseItem customerMedicinePurchaseItem = new();
-
-        //        customerMedicinePurchaseItem.CustomerMedicinePurchaseId = model.CustomerMedicinePurchaseId;
-        //        customerMedicinePurchaseItem.MedicineId = model.MedicineId;
-        //        customerMedicinePurchaseItem.Quantity = model.Quantity;
-        //        customerMedicinePurchaseItem.Price = finalPrice;
-        //        customerMedicinePurchaseItem.DiscountPercent = 5;
-        //        customerMedicinePurchaseItem.TaxPercentage = medicine.TaxPercentage;
-
-        //        _context.CustomerMedicinePurchaseItem.Add(customerMedicinePurchaseItem);
-        //        _context.SaveChanges();
-
-        //        CustomerMedicinePurchaseItemDto customerMedicinePurchaseItemDto = new(
-        //            customerMedicinePurchaseItem.Id,
-        //            customerMedicinePurchaseItem.CustomerMedicinePurchaseId,
-        //            customerMedicinePurchaseItem.MedicineId,
-        //            customerMedicinePurchaseItem.Quantity,
-        //            customerMedicinePurchaseItem.Price,
-        //            customerMedicinePurchaseItem.DiscountPercent,
-        //            customerMedicinePurchaseItem.TaxPercentage
-        //        );
-
-        //        return Ok(customerMedicinePurchaseItemDto);
-        //    }
-
-        //    [HttpGet("{id}")]
-
-        //    public IActionResult GetItemById(int id)
-        //    {
-        //        var model = _context.CustomerMedicinePurchaseItem
-        //            .Include(item => item.Medicine)
-        //            .Include(item => item.CustomerMedicinePurchase)
-        //            .Select(item => new 
-        //            {
-        //                item.Id,
-        //                item.Quantity,
-        //                item.Price,
-        //                item.DiscountPercent,
-        //                item.TaxPercentage,
-        //                SaleId = item.CustomerMedicinePurchaseId,
-        //                CustomerName = item.CustomerMedicinePurchase.CustomerName,
-        //                MedicineName = item.Medicine.Name,
-        //                MedicineBrand = item.Medicine.Brand
-        //            })
-        //            .FirstOrDefault(m => m.Id == id);
-
-        //        if (model == null)
-        //        {
-        //            return NotFound("Purchase item not found");
-        //        }
-        //        return Ok(model);
-        //    }
     }
 }

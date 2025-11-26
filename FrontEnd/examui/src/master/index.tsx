@@ -1,6 +1,6 @@
 import { Route, Routes } from "react-router-dom";
-import MedicineAdd from "./pages/medicines/Medicine-List-Add";
-import MedicineEdit from "./pages/medicines/Medicine-List-Edit";
+import MedicineAdd from "./pages/medicines/Medicines-Add";
+import MedicineEdit from "./pages/medicines/Medicines-Edit";
 import CustomerPurchasedList from "./pages/customer-purchase-item/Customer-Purchased-List";
 import CustomerPurchaseItem from "./pages/customer-purchase-item/Customer-Purchased-Item";
 import LowStock from "./pages/medicines/LowStock";

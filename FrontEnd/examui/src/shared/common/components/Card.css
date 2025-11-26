@@ -63,7 +63,7 @@ body {
   /* A nice background for contrast */
   background-color: #f4f7f6;
   /* Remove default margin */
-  margin: 0;
+  margin: 10;
   /* Smooth transitions for better hover effects */
   transition: background-color 0.3s ease;
 }

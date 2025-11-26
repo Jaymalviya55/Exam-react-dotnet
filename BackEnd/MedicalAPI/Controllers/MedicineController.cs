@@ -18,7 +18,7 @@ namespace MedicalAPI.Controllers
             _context = context;
         }
         [HttpGet]
-        public OkObjectResult GetAll()
+        public IActionResult GetAll()
         {
             List<MedicineDto> medicineDto = _context.Medicine.Join
                 (_context.MedicineType,

@@ -2,6 +2,7 @@ import { useNavigate } from "react-router";
 import Header from "../../../shared/common/components/Header";
 import { DataGrid } from "../../../shared/common/grid";
 import { useMedicineListQuery } from "../../components/queries";
+import "../../../index.css";
 
 export default function MedicinesList() {
   const { data = [] } = useMedicineListQuery();
@@ -9,32 +10,10 @@ export default function MedicinesList() {
   const navigate = useNavigate();
   return (
     <>
-      <Header title="Medicines " />
       <div>
-        <button
-          type="button"
-          onClick={() => navigate(`/master/customer-purchased-list`)}
-        >
-          Sold Items
-        </button>
-        <button type="button" onClick={() => navigate(`/master/low-stock`)}>
-          Low-Stock
-        </button>
-        <button
-          type="button"
-          onClick={() => navigate(`/master/customer-medicine-purchase`)}
-        >
-          Add Customer
-        </button>
-        <button
-          type="button"
-          onClick={() => navigate(`/master/medicines-list-add`)}
-        >
-          Add Medicine
-        </button>
-        <button type="button" onClick={() => navigate(`/report/sales`)}>
-          Report
-        </button>
+        <Header title="Medicines " />
+        <hr />
+
         <DataGrid
           data={data}
           columns={[
@@ -83,7 +62,7 @@ export default function MedicinesList() {
             //   },
             // },
             {
-              buttonCaption: "Edit",
+              buttonCaption: "",
               onClick: async (item) => {
                 navigate(`/master/medicines-list-edit/${item.id}`);
               },

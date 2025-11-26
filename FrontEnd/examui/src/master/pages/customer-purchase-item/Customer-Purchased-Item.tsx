@@ -1,6 +1,6 @@
 import { useNavigate } from "react-router-dom";
 import { post } from "../../../shared/common/api";
-import CustomerPurchaseForm from "../../components/CustomerPurchaseForm";
+import CustomerPurchaseForm from "../../components/Customer-Medicine-Item-Form";
 import "../../components/Form.css";
 export default function CustomerPurchaseItem() {
   const navigate = useNavigate();

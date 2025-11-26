@@ -1,4 +1,6 @@
 import "./DataGrid.css";
+import { FaRegPenToSquare } from "react-icons/fa6"; // Or 'react-icons/fa' depending on version
+// Assuming you are using a modern version of React Icons for the "pen-to-square" icon
 
 interface ColumnType<T> {
   field?: keyof T;
@@ -44,7 +46,20 @@ export default function DataGrid<T>(props: DataGridProps<T>) {
                         onClick={() => {
                           col.onClick?.(item);
                         }}
+                        style={{
+                          padding: "5px 10px",
+                          backgroundColor: "#4CAF50",
+                          color: "white",
+                          border: "none",
+                          borderRadius: "4px",
+                          cursor: "pointer",
+                          display: "flex",
+                          alignItems: "center",
+                          justifyContent: "center",
+                          margin: "0 auto",
+                        }}
                       >
+                        <FaRegPenToSquare style={{ marginRight: "5px" }} />
                         {col.buttonCaption}
                       </button>
                     </td>

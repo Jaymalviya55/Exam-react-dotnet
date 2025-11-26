@@ -2,9 +2,9 @@
 {
     public class MedicineTypeDto (int Id,string Name)
     {
-        public int Id { get; set; } = Id;
+        public int Id { get; } = Id;
 
-        public string Name { get; set; } = Name;
+        public string Name { get; } = Name;
 
     }
 }

@@ -8,6 +8,6 @@ namespace MedicalAPI.Dtos
        
         [StringLength(maximumLength: 100, MinimumLength = 2, ErrorMessage = "Name must be between 2 and 100 characters.")]
         [Required]
-        public string Name { get; set; } = null!;
+        public string Name { get; set; } = string.Empty;
     }
 }
