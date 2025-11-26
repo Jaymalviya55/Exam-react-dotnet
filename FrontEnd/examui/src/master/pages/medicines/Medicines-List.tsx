@@ -62,7 +62,7 @@ export default function MedicinesList() {
             //   },
             // },
             {
-              buttonCaption: "",
+              buttonCaption: "Edit",
               onClick: async (item) => {
                 navigate(`/master/medicines-list-edit/${item.id}`);
               },

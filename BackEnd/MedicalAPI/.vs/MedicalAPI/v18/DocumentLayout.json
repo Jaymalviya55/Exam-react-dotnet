@@ -74,8 +74,7 @@
               "RelativeToolTip": "Dtos\\ReceiptItemDto.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-26T09:51:48.95Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-26T09:51:48.95Z"
             },
             {
               "$type": "Document",
@@ -87,8 +86,7 @@
               "RelativeToolTip": "Dtos\\ReceiptDto.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-26T09:51:41.542Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-26T09:51:41.542Z"
             },
             {
               "$type": "Document",
@@ -100,8 +98,7 @@
               "RelativeToolTip": "Dtos\\MedicineTypeReq.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA3AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-26T08:40:14.518Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-26T08:40:14.518Z"
             },
             {
               "$type": "Document",
@@ -113,8 +110,7 @@
               "RelativeToolTip": "Modals\\MedicineType.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAqwAQAAAARAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-26T08:38:38.374Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-26T08:38:38.374Z"
             },
             {
               "$type": "Document",
@@ -126,8 +122,7 @@
               "RelativeToolTip": "Modals\\CustomerMedicinePurchaseItem.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAqwBAAAAAyAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-26T04:41:20.76Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-26T04:41:20.76Z"
             },
             {
               "$type": "Document",
@@ -139,8 +134,7 @@
               "RelativeToolTip": "Modals\\CustomerMedicinePurchase.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAqwA4AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-26T10:01:47.684Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-26T10:01:47.684Z"
             },
             {
               "$type": "Document",
@@ -165,8 +159,7 @@
               "RelativeToolTip": "Dtos\\MedicineTypeDto.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAqwAIAAAARAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-26T08:36:31.898Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-26T08:36:31.898Z"
             },
             {
               "$type": "Document",
@@ -178,8 +171,7 @@
               "RelativeToolTip": "Controllers\\CustomerPurchaseItemController.cs",
               "ViewState": "AgIAAFwAAAAAAAAAAAAIwDQAAAAWAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-26T04:27:00.963Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-26T04:27:00.963Z"
             },
             {
               "$type": "Document",
@@ -191,8 +183,7 @@
               "RelativeToolTip": "Dtos\\CustomerMedicinePurchaseReq.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAArAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-26T04:38:54.28Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-26T04:38:54.28Z"
             },
             {
               "$type": "Document",
@@ -204,8 +195,7 @@
               "RelativeToolTip": "Dtos\\CustomerMedicinePurchaseItemReq.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAowBsAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-26T04:40:05.709Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-26T04:40:05.709Z"
             },
             {
               "$type": "Document",
@@ -217,8 +207,7 @@
               "RelativeToolTip": "Dtos\\CustomerMedicinePurchaseDto.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-26T08:36:58.271Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-26T08:36:58.271Z"
             },
             {
               "$type": "Document",
@@ -230,8 +219,7 @@
               "RelativeToolTip": "Controllers\\MedicineController.cs",
               "ViewState": "AgIAAAkAAAAAAAAAAAAAAB8AAAAjAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-26T05:39:40.808Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-26T05:39:40.808Z"
             }
           ]
         }
